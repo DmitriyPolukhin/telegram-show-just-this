@@ -92,7 +92,9 @@ xcodebuild test -project ShowJustThis.xcodeproj -scheme ShowJustThis \
 
 - **Checked** in the iPhone 18 Pro simulator, iOS 27.3, with eight UI tests: swipes in four directions, zoom, tap to show
   and hide the lock, the ⋯ menu, leaving and relaunching, a wrong face twice, cancelling, the right face, an album.
-- **Not checked:** a real iPhone, the passcode fallback, Touch ID, an iPhone without a passcode, VoiceOver, Reduce Motion.
+- **Tried by hand** on an iPhone 14 Pro Max, iOS 27.2.1: the main flow, from the lock to the real Face ID and back.
+- **Not checked:** on a real iPhone, a wrong face and relaunching; anywhere, the passcode fallback, Touch ID, an iPhone
+  without a passcode, VoiceOver, Reduce Motion.
 - **Not in the prototype:** hiding Telegram's own message banners, calls, videos, landscape and iPad.
 - The chat is local. Nothing is sent anywhere.
 - The viewer around the lock follows Telegram 13.5. *View in Chat* and *Reply* go back to the chat, the other items only
