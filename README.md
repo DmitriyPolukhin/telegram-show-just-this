@@ -57,14 +57,14 @@ A photo from an album asks first: *Just This Photo* or *Whole Album*. Under the 
 | `ShowJustThis/Demo/SimulatedFaceID.swift` | The look of Face ID for the simulator, which has no camera |
 | `ShowJustThisUITests/LockTests.swift` | Tries to get out from under the lock |
 
-**Where it goes in Telegram-iOS.** Read from the source of 13.5 (`4334a02`), not built into Telegram.
+**Where it goes in Telegram-iOS.** Read from the source of 13.5 (`4334a02`), not built into Telegram. Paths are inside `submodules/`.
 
 | Change | File |
 |---|---|
 | The button next to ⋯ | `GalleryUI/Sources/Items/ChatImageGalleryItem.swift`, `_rightBarButtonItems` |
 | No paging | `GalleryUI/Sources/GalleryPagerNode.swift`, `pagingEnabledPromise` |
 | Buttons and closing | `GalleryUI/Sources/GalleryControllerNode.swift`, `setControlsHidden`, `dismiss` |
-| ⋯ coming out of the lock | `NavigationBarComponent/Sources/NavigationBarGlassAnimation.swift`, which has the springs of iOS toolbars |
+| ⋯ coming out of the lock | `TelegramUI/Components/NavigationBarComponent/Sources/NavigationBarGlassAnimation.swift`, which has the springs of iOS toolbars |
 | Passcode fallback | `LocalAuth/Sources/LocalAuth.swift`, which accepts biometrics only today |
 | Second swipe to leave | `Display/Source/NativeWindowHostView.swift` |
 
